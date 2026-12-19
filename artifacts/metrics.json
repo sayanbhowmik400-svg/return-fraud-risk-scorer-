@@ -1,0 +1,11 @@
+{
+  "model_version": "xgb-v1.0",
+  "rows": 8000,
+  "unique_customers": 1965,
+  "logistic_pr_auc": 0.4324,
+  "logistic_roc_auc": 0.6995,
+  "xgboost_pr_auc": 0.4383,
+  "xgboost_roc_auc": 0.6976,
+  "baseline_order_value_mean": 3306.01,
+  "baseline_return_rate_mean": 0.2017
+}
