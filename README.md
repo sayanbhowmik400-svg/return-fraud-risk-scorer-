@@ -1,1 +1,9 @@
 # return-fraud-risk-scorer-
+
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+shap>=0.44.0
+joblib>=1.3.0
+streamlit>=1.32.0
