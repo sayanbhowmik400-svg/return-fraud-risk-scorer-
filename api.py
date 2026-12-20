@@ -1,4 +1,5 @@
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+IST = timezone(timedelta(hours=5, minutes=30))
 from pathlib import Path
 import sqlite3
 from typing import Any
@@ -126,7 +127,8 @@ def score_order(req: ScoreRequest) -> dict[str, Any]:
     init_db()
     risk_score, reasons = compute_risk_score(req)
     decision = decide(risk_score, req.low_threshold, req.high_threshold)
-    ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    ts = datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S")
+
 
     with sqlite3.connect(DB_PATH) as conn:
         cur = conn.execute(
