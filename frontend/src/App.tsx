@@ -44,7 +44,7 @@ type SimulateResponse = {
   expected_blocks: number;
 };
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "";
 const AUDIT_ENDPOINTS = ["/audit", "/audit-log", "/api/audit", "/decisions"];
 
 const DEFAULT_PRESETS: CsvCaseRow[] = [
