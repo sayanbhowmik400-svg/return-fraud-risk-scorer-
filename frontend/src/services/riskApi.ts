@@ -1,4 +1,5 @@
-const API_BASE = import.meta.env.VITE_RISK_API_URL ?? "http://localhost:8000";
+const API_BASE = import.meta.env.VITE_RISK_API_URL ?? "";
+
 
 export interface ScorePayload {
   account_age_days: number;
