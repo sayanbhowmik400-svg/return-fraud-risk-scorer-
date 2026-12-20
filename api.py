@@ -113,9 +113,7 @@ def on_startup() -> None:
     init_db()
 
 
-@app.get("/")
-def root() -> dict[str, str]:
-    return {"status": "ok", "service": "verity-risk-ml-api"}
+
 
 
 @app.get("/health")
@@ -189,3 +187,8 @@ def simulate_roi(req: SimulateRequest) -> dict[str, Any]:
         "expected_blocks": expected_blocks,
         "estimated_savings": estimated_savings,
     }
+from fastapi.staticfiles import StaticFiles
+
+DIST_DIR = BASE_DIR / "frontend" / "dist"
+if DIST_DIR.exists():
+    app.mount("/", StaticFiles(directory=DIST_DIR, html=True), name="frontend")
